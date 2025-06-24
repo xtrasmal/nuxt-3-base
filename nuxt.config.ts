@@ -11,11 +11,15 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxt/image',
     '@nuxt/scripts',
-    '@vite-pwa/nuxt',
+    'shadcn-nuxt',
   ],
   vite: {
-      plugins: [
-        tailwindcss(),
-      ],
-    },
+    plugins: [
+      tailwindcss(),
+    ],
+  },
+  shadcn: {
+    prefix: '',
+    componentDir: './components/ui'
+  }
 })
